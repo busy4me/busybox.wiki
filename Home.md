@@ -71,6 +71,62 @@ busy --start-walking
 busy --stop-mouse-move-around
 ```
 
+#### set_crontab (under development)
+- set's crontab tasks
+``` shell
+busy set_crontab fb-post # set task fb-post --comment all 'on'
+busy set_crontab all # all crontabs tasks 'on'
+busy set_crontab "job"
+```
+
+#### CRON (under development)
+- operations in crontab
+``` shell
+busy CRON --disable job
+busy CRON --enable job
+busy CRON --status # shows crontab list
+busy CRON --setup "job"
+```
+- available "jobs"
+```
+fb-post --comment all
+fb-post -c all
+```
+
+#### COMMENT
+- comments particular post
+``` shell
+busy COMMENT all
+# comments all posts, 1 by 1 from default database
+# starts from the oldest
+```
+``` shell
+busy COMMENT fb.com/group/1234567890/permalink/1234567890
+# delete comment if exists and comments particular post,
+# with default "comment" associated with this post
+# (or default comment if not exists in database)
+```
+
+#### FIND
+- find
+``` shell
+busy FIND
+```
+
+#### DB
+- database operations
+``` shell
+busy DB --show
+# shows list of all tables
+```
+``` shell
+busy DB --show
+# shows list of all tables
+```
+``` shell
+busy DB --show
+# shows list of all tables
+```
 
 ---  
 ## update (as root only)
