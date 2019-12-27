@@ -196,7 +196,8 @@ busy SYSTEM -cc
 ```
 > more functions under development
 ---  
-## update (as root only)
+## update
+- _"update"_ command run as _root_ 📌
 ``` shell
 update --full
 # update all files
@@ -229,6 +230,10 @@ update -h|--help
 update --update
 # update itself, it is updating "update" file
 ```
+``` ruby
+update --busy
+# update "busy" file
+```
 ``` sh
 update "[path/]file"
 # update particular file, eg.
@@ -238,7 +243,6 @@ update "fb/fb-login"
 update "frame01"
 # update file frame01
 ```
-> 📌 TIP: _"update"_ command run as _root_
 
 ## users in _busy4me_ system
 ``` shell
