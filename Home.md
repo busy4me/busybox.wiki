@@ -194,13 +194,50 @@ busy SYSTEM --clip-clear
 # or
 busy SYSTEM -cc
 ```
-
+> more functions under development
 ---  
 ## update (as root only)
 ``` shell
-update busy
+update --full
+# update all files
 ```
-run as _root_
+``` shell
+update --logrotate
+# update /etc/logrotate.d/busy4me file
+```
+``` shell
+update --cron_task
+# update root cron tasks in /etc/cron.d/compare_logs_reboot
+```
+``` shell
+update --binaries
+# update big binary files only in "busy" directory
+```
+``` shell
+update --tint2rc
+# update tint2 config file
+```
+``` shell
+update --openbox
+# update openbox config file
+```
+``` shell
+update -h|--help
+# short help
+```
+``` shell
+update --update
+# update itself, it is updating "update" file
+```
+``` shell
+update [path/]file
+# update particular file, eg.
+update fb/fb-login
+# without path, update file from main directory busy4me, eg.
+update frame01
+# update file frame01
+```
+> 📌 TIP: _"update"_ command run as _root_
 
 ## users in _busy4me_ system
 ``` shell
