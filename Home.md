@@ -117,15 +117,82 @@ busy FIND
 - database operations
 ``` shell
 busy DB --show
-# shows list of all tables
+busy DB -s
+# show list of all tables
 ```
 ``` shell
-busy DB --show
-# shows list of all tables
+busy DB --show table
+# show all records in table, eg. busy DB --show fb_posts
 ```
 ``` shell
-busy DB --show
-# shows list of all tables
+busy DB --create table
+# create table, eg. busy DB -create fb_pages
+```
+``` shell
+busy DB --drop table
+# drop table
+```
+``` shell
+busy DB --delete table
+# delete table
+```
+available tables:
+``` shell
+socialmedia
+fb_user
+fb_posts
+fb_groups
+fb_group__metadata
+fb_people
+fb_friends
+fb_user__UrlName
+fb_pages
+fb_page__metadata
+fb_plan
+yo_user
+in_user
+```
+``` shell
+busy DB --update fb_groups
+# update fb_groups
+# execute /opt/busy4me/fb/fb-groups
+```
+``` shell
+busy DB --update fb_groups --category category
+# update fb_groups
+# execute /opt/busy4me/fb/fb-groups --category category
+```
+``` shell
+busy DB --update fb_groups --collect-info
+# collect info from first group from table fb_groups
+# execute /opt/busy4me/fb/fb-collect-info
+busy DB --update fb_groups --collect-info --loop
+# collect info from all groups in fb_groups
+# execute /opt/busy4me/fb/fb-collect-info --loop
+```
+``` shell
+busy DB --update fb_groups --save-my-groups
+# save user's groups in fb_groups table
+# execute /opt/busy4me/fb/fb-save-my-groups
+```
+``` shell
+busy DB --update fb_pages --save-my-pages
+# save user's pages in fb_pages table
+# execute /opt/busy4me/fb/fb-save-my-pages
+```
+``` shell
+busy DB --update fb_friends --save-my-friends
+# save user's friends in fb_friends table
+# execute /opt/busy4me/fb/fb-save-my-friends
+```
+
+#### SYSTEM
+- system commands
+``` shell
+busy SYSTEM --clip-clear
+# set clipboard blank
+# or
+busy SYSTEM -cc
 ```
 
 ---  
