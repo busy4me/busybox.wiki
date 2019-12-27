@@ -225,14 +225,15 @@ update --openbox
 update -h|--help
 # short help
 ```
-``` shell
+``` ruby
 update --update
 # update itself, it is updating "update" file
 ```
-``` shell
+``` sh
 update [path/]file
 # update particular file, eg.
 update fb/fb-login
+
 # without path, update file from main directory busy4me, eg.
 update frame01
 # update file frame01
