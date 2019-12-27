@@ -230,12 +230,12 @@ update --update
 # update itself, it is updating "update" file
 ```
 ``` sh
-update [path/]file
+update "[path/]file"
 # update particular file, eg.
-update fb/fb-login
+update "fb/fb-login"
 
 # without path, update file from main directory busy4me, eg.
-update frame01
+update "frame01"
 # update file frame01
 ```
 > 📌 TIP: _"update"_ command run as _root_
