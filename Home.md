@@ -9,9 +9,9 @@ ISO CD image from official website
 ``` shell
 wget busy4.me/init-0 && bash ./init-0
 ```
-3. After few minutes, You will see the Chrome browser and window with initial login username and password.
-4. Type your login and password and click OK. The login will be "walking around" the portal and simulate natural behavioral movements.
-5. The _"host"_ busy4me is ready to operate with remote console and website.
+3. After few minutes, You will see the Chrome browser and login window.
+4. Type your login and password and click OK. After successful the login will be "walking around" the portal and simulate natural behavioral movements.
+5. Now, your _busy4me host_ is ready to operate via busy4.me website.
 ---
 ## Remote console
 Login by ssh on port 22, as root  (the IP in the right bottom conner of your _"host"_ window)  
