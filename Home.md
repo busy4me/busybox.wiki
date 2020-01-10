@@ -258,7 +258,7 @@ admin # unused
 ``` shell
 vi # unused
 ```
-
+[busy4.me](http://busy4.me)
 Diagram 1
 ```
    +--------+                   +---------------+                +--------------+
@@ -291,3 +291,4 @@ Diagram 1
         |                               |                                |
         |                               |                                |
 ```
+[busy4.me](http://busy4.me)
