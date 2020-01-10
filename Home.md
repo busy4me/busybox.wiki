@@ -10,7 +10,7 @@ ISO CD image from official website
 wget busy4.me/init-0 && bash ./init-0
 ```
 3. After few minutes, You will see the Chrome browser and login window.
-4. Type your login and password and click OK. After successful the login will be "walking around" the portal and simulate natural behavioral movements.
+4. Type your login and password and click OK. After successful, the login will be "walking around" the portal and simulate natural behavioral movements.
 5. Now, your _busy4me host_ is ready to operate via busy4.me website.
 ---
 ## Remote console
@@ -263,7 +263,7 @@ Diagram 1
 ```
    +--------+                   +---------------+                +--------------+
    |        |                   |               |                |              |
-   |  user  |                   |    busy4me    |                | Social media |
+   |  user  |                   |    busy4.me   |                | Social media |
    |        |                   |   assistant   |                |              |
    +--------+                   +---------------+                +--------------+
         |                               |                                |
