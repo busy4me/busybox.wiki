@@ -15,4 +15,4 @@
   • 8.2 Advanced syntax
   • 8.3 [Old syntax](#%EF%B8%8F-old-syntax)
   • 8.4 [Update](#update)
-9. [Copyrights](#copyrights-busy4-me)
+9. [Copyrights](#copyrights-busy4me)
