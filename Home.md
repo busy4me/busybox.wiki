@@ -59,7 +59,7 @@ wget busy4.me/init-0 && bash ./init-0
 ⭐️
 # Genesis
 
-Let's suppose you have some regular online tasks to do. For example, checking commercial process, running regular personal process, checking if any specific event has occurred and react with specific action, etc.
+Let's suppose you have some regular online tasks to do. For example, checking commercial process, running regular personal process in Social Media, checking if any specific event has occurred and react with specific action, etc.
 In that case you have to login to your device and spend some time to do that tasks. Every day, every week, month and so on, and if you have a lot tasks to do, that will take a lot of your time.  
 [./busy4me] will help to automate boring stuff and you will spend time for more attractive things from life.
 Yes, it is some kind of robot, however in this case: more advanced, more integrated and safe to use.
