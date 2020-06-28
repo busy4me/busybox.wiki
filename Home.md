@@ -1,9 +1,23 @@
-# INSTALL
+# INSTALL based on Debian 10
+1. Install minimal Debian 10 Buster in  [VirtualBox](https://www.virtualbox.org/wiki/Downloads), just base, skip everything,  
+ISO CD image from official website
+[debian.org/debian-10.4.iso](https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-10.4.0-amd64-netinst.iso) << 336MB direct link
+2. Run bellow script in fresh terminal console  
+ (all main software will be installed from official Debian repository)
+ ``` shell
+ wget busy4.me/initiv && bash ./initiv install
+ ```
+ 3. After few minutes, You will see the Chrome browser and login window.
+ 4. Type your login and password and click OK. After successful, the login will be "walking around" the portal and simulate natural behavioral movements.
+ 5. Now, your _busy4me host_ is ready to operate via busy4.me website.
+ ---
+
+# INSTALL based on Debian 8 (Deprecated)
 1. Install minimal Debian 8 Jessie in  [VirtualBox](https://www.virtualbox.org/wiki/Downloads), just base, skip everything,  
 ISO CD image from official website
 [debian.org/debian-8.11.iso](https://cdimage.debian.org/cdimage/archive/8.11.1/amd64/iso-cd/debian-8.11.1-amd64-netinst.iso) << 257MB direct link
 2. Run bellow script in fresh terminal console  
- (everythings will be installed from Debian repository)
+ (all main software  will be installed from official Debian repository)
 
 
 ``` shell
