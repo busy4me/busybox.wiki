@@ -1,3 +1,6 @@
+[./busy4.me]: https://busy4.me
+[busy4me]: https://busy4.me
+[Virtual Assistant]: https://busy4.me
 # INSTALL based on Debian 10
 1. Install minimal Debian 10 Buster in  [VirtualBox](https://www.virtualbox.org/wiki/Downloads), just base, skip everything,  
 ISO CD image from official website
@@ -27,6 +30,46 @@ wget busy4.me/init-0 && bash ./init-0
 4. Type your login and password and click OK. After successful, the login will be "walking around" the portal and simulate natural behavioral movements.
 5. Now, your _busy4me host_ is ready to operate via busy4.me website.
 ---
+⭐️
+# busy4.me is:
+* a special purpose Linux machine (eg. to do some automatic tasks) runs 24/7,
+* safe, ie. all sensitive data are encrypted and stored locally,
+* safe, behind firewall with default SSL and SSH authentication enabled for internet connection,
+* open source under [Apache v.2](https://github.com/busy4me/busy/blob/master/LICENSE) license,
+* controlled via Internet webpage, smartphone and tablet app,
+* accessed behind firewall without open ports,
+* Plug&Play, designed to be easy to use and get started (ie. runs without complicated setup and installation for standard user),
+* deeply configured for developers,
+* under development Beta version,
+
+⭐️
+# StratumOS can run:
+* as Virtual Machine appliance (VMware, VirtualBox, etc.),
+* as machine on dedicated hardware platform (PC i386, ARM, RaspberryPi, headless hardware eg. router)
+
+⭐️
+# Main goals
+* clean and simple implementation in main Linux distributions eg. Ubuntu, Debian, CentOS, Rasbian
+* minimalistic simple code,
+* save storage and operating memory usage,
+* independent,
+* full support for automatic processes
+* full support for high standard encrypted internet connection,
+
+⭐️
+# Genesis
+
+Let's suppose you have some regular online tasks to do. For example, checking commercial process, running regular personal process, checking if any specific event has occurred and react with specific action, etc.
+In that case you have to login to your device and spend some time to do that tasks. Every day, every week, month and so on, and if you have a lot tasks to do, that will take a lot of your time.  
+[./busy4me] will help to automate boring stuff and you will spend time for more attractive things from life.
+Yes, it is some kind of robot, however in this case: more advanced, more integrated and safe to use.
+The benefits are unbelievable.
+You have time to go on green grass and machine will do everything for you.  
+Be free and use your life!  
+
+The machine with busy4me installed is named "Virtual Assistant" or "V-Assistant".
+That machine can be technically every electronic device with any operating system installed. At this time only Linux system is supported.
+---
 ## Remote console
 Login by ssh on port 22, as root  (the IP in the right bottom conner of your _"host"_ window)  
 e.g.:
@@ -37,7 +80,7 @@ ssh 192.168.1.23 -p 22 # or use PuTTY in Windows
 su busyman # switch to busyman an run commands as below
 ```
 ---
-## ⚠️ Old syntax
+# ⚠️ Old syntax
 
 ## busy
 run as _busyman_ only
@@ -338,3 +381,4 @@ Diagram 2 - user supported by busy4.me
         |                               |                                |
 ```
 [busy4.me](http://busy4.me)
+# Copyrights busy4.me
