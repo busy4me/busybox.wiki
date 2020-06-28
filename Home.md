@@ -66,9 +66,9 @@ Yes, it is some kind of robot, however in this case: more advanced, more integra
 The benefits are unbelievable.
 You have time to go on green grass and machine will do everything for you.  
 Be free and use your life!  
-
 The machine with busy4me installed is named "Virtual Assistant" or "V-Assistant".
-That machine can be technically every electronic device with any operating system installed. At this time only Linux system is supported.
+
+* This V-Assistant can be technically every electronic device with any operating system installed. At this time only Linux system is supported.
 ---
 ## Remote console
 Login by ssh on port 22, as root  (the IP in the right bottom conner of your _"host"_ window)  
