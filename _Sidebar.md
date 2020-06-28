@@ -1,5 +1,5 @@
 1. Index
-2. What is [./busy4.me](https://github.com/busy4me)?
+2. [What is ./busy4.me?](#busy4.me-is)
 3. What [./busy4.me](https://github.com/busy4me) can do?
 4. Main goals
 5. User guide
