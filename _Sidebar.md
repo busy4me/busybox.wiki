@@ -1,6 +1,6 @@
 1. Index  
-2. [What is ./busy4.me?](#busy4.me-is)
-3. [Where ./busy4.me can run?](#stratumos-can-run)
+2. [What is ./busy4.me?](#busy4me-is)
+3. [Where ./busy4.me can run?](#busy4me-can-run)
 4. [Main goals](#main-goals)
 5. User guide
  • 5.1. Installation

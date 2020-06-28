@@ -43,7 +43,7 @@ wget busy4.me/init-0 && bash ./init-0
 * under development Beta version,
 
 ⭐️
-# StratumOS can run:
+# busy4me can run:
 * as Virtual Machine appliance (VMware, VirtualBox, etc.),
 * as machine on dedicated hardware platform (PC i386, ARM, RaspberryPi, headless hardware eg. router)
 
