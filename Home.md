@@ -1,7 +1,7 @@
 [./busy4.me]: https://busy4.me
 [busy4me]: https://busy4.me
 [Virtual Assistant]: https://busy4.me
-# INSTALL based on Debian 10
+# INSTALL on Linux Debian 10
 1. Install minimal Debian 10 Buster in  [VirtualBox](https://www.virtualbox.org/wiki/Downloads), just base, skip everything,  
 ISO CD image from official website
 [debian.org/debian-10.4.iso](https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-10.4.0-amd64-netinst.iso) << 336MB direct link
@@ -15,7 +15,7 @@ ISO CD image from official website
  5. Now, your _busy4me host_ is ready to operate via busy4.me website.
  ---
 
-# INSTALL based on Debian 8 (Deprecated)
+# INSTALL on Linux Debian 8 (Deprecated)
 1. Install minimal Debian 8 Jessie in  [VirtualBox](https://www.virtualbox.org/wiki/Downloads), just base, skip everything,  
 ISO CD image from official website
 [debian.org/debian-8.11.iso](https://cdimage.debian.org/cdimage/archive/8.11.1/amd64/iso-cd/debian-8.11.1-amd64-netinst.iso) << 257MB direct link
@@ -30,7 +30,7 @@ wget busy4.me/init-0 && bash ./init-0
 4. Type your login and password and click OK. After successful, the login will be "walking around" the portal and simulate natural behavioral movements.
 5. Now, your _busy4me host_ is ready to operate via busy4.me website.
 ---
-⭐️
+⭐️ What is busy4.me?  
 # busy4.me is:
 * a special purpose Linux machine (eg. to do some automatic tasks) runs 24/7,
 * safe, ie. all sensitive data are encrypted and stored locally,
@@ -38,12 +38,12 @@ wget busy4.me/init-0 && bash ./init-0
 * open source under [Apache v.2](https://github.com/busy4me/busy/blob/master/LICENSE) license,
 * controlled via Internet webpage, smartphone and tablet app,
 * accessed behind firewall without open ports,
-* Plug&Play, designed to be easy to use and get started (ie. runs without complicated setup and installation for standard user),
-* deeply configured for developers,
-* under development Beta version,
+* Click&Play, designed to be easy to use and get started  
+(ie. runs without complicated setup and installation for standard user),
+* deeply configured for developers,  
 
-⭐️
-# busy4me can run:
+⭐️ Where busy4.me can run?
+# busy4.me can run:
 * as Virtual Machine appliance (VMware, VirtualBox, etc.),
 * as machine on dedicated hardware platform (PC i386, ARM, RaspberryPi, headless hardware eg. router)
 
