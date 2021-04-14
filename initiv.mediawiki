@@ -1,0 +1,3 @@
+initiv
+initiv install
+initiv -s 1
