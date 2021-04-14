@@ -1,3 +1,6 @@
-initiv
-initiv install
-initiv -s 1
+# initiv
+
+<code>initiv install</code>
+
+<pre style="color: red">initiv -s 1</pre>
+#
