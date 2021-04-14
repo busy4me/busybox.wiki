@@ -3,6 +3,12 @@
 <code>initiv install</code>
 
 <pre style="color: red">initiv -s 1</pre>
+
 # runtime
 
-__service
+<code>initiv
+__service</code>
+<table> |1 |2 3
+</table>
+
+# anime

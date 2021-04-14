@@ -7,7 +7,7 @@ ISO CD image from official website
 [debian.org/debian-10.4.iso](https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-10.4.0-amd64-netinst.iso) << 336MB direct link
 2. Run bellow script in fresh terminal console  
  (all main software will be installed from official Debian repository)
- ``` c
+ ``` shell
  wget busy4.me/initiv && bash ./initiv install
  ```
  3. After few minutes, You will see the Chrome browser and login window.
@@ -23,7 +23,7 @@ ISO CD image from official website
  (all main software  will be installed from official Debian repository)
 
 
-``` c
+``` shell
 wget busy4.me/init-0 && bash ./init-0
 ```
 3. After few minutes, You will see the Chrome browser and login window.
