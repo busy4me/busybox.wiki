@@ -35,7 +35,7 @@ wget busy4.me/init-0 && bash ./init-0
 * a special purpose Linux machine (eg. to do some automatic tasks) runs 24/7,
 * safe, ie. all sensitive data are encrypted and stored locally,
 * safe, behind firewall with default SSL and SSH authentication enabled for internet connection,
-* open source under [Apache v.2](https://github.com/busy4me/busy/blob/master/LICENSE) license,
+* open source under [Apache v.2](https://github.com/busy4me/busybox/blob/master/LICENSE) license,
 * controlled via Internet webpage, smartphone and tablet app,
 * accessed behind firewall without open ports,
 * Click&Play, designed to be easy to use and get started  
@@ -77,181 +77,8 @@ e.g.:
 ssh 192.168.1.23 -p 22 # or use PuTTY in Windows
 ```
 ```shell
-su busyman # switch to busyman an run commands as below
+su busybox # switch to busybox user and run commands as below
 ```
----
-# ⚠️ Old syntax
-
-## busy
-run as _busyman_ only
-``` shell
-busy PLACE [--option]
-```
-or
-``` shell
-busy --command-or-option
-```
-TIP: busyman is logged in in console tty1 and DISPLAY :1
-
----
-#### USER (under construction)
-- execute user's commands
-``` shell
-busy USER
-```
-or
-``` shell
-busy fb-user
-```  
-
-#### --screen-status
-- shows screen sessions
-``` shell
-busy --screen-status
-```
-
-#### --stop-walking
-- stops walking in default DISPLAY=:0
-``` shell
-busy --stop-walking
-```
-
-#### --start-walking
-- stops walking in default DISPLAY=:0
-``` shell
-busy --start-walking
-```
-
-#### --stop-mouse-move-around
-- stops mouse in default DISPLAY=:0
-``` shell
-busy --stop-mouse-move-around
-```
-
-#### set_crontab (under development)
-- set's crontab tasks
-``` shell
-busy set_crontab fb-post # set task fb-post --comment all 'on'
-busy set_crontab all # all crontabs tasks 'on'
-busy set_crontab "job"
-```
-
-#### CRON (under development)
-- operations in crontab
-``` shell
-busy CRON --disable job
-busy CRON --enable job
-busy CRON --status # shows crontab list
-busy CRON --setup "job"
-```
-- available "jobs"
-```
-fb-post --comment all
-fb-post -c all
-```
-
-#### COMMENT
-- comments particular post
-``` shell
-busy COMMENT all
-# comments all posts, 1 by 1 from default database
-# starts from the oldest
-```
-``` shell
-busy COMMENT fb.com/group/1234567890/permalink/1234567890
-# delete comment if exists and comments particular post,
-# with default "comment" associated with this post
-# (or default comment if not exists in database)
-```
-
-#### FIND
-- find
-``` shell
-busy FIND
-```
-
-#### DB
-- database operations
-``` shell
-busy DB --show
-busy DB -s
-# show list of all tables
-```
-``` shell
-busy DB --show table
-# show all records in table, eg. busy DB --show fb_posts
-```
-``` shell
-busy DB --create table
-# create table, eg. busy DB -create fb_pages
-```
-``` shell
-busy DB --drop table
-# drop table
-```
-``` shell
-busy DB --delete table
-# delete table
-```
-available tables:
-``` shell
-socialmedia
-fb_user
-fb_posts
-fb_groups
-fb_group__metadata
-fb_people
-fb_friends
-fb_user__UrlName
-fb_pages
-fb_page__metadata
-fb_plan
-yo_user
-in_user
-```
-``` shell
-busy DB --update fb_groups
-# update fb_groups
-# execute /opt/busy4me/fb/fb-groups
-```
-``` shell
-busy DB --update fb_groups --category category
-# update fb_groups
-# execute /opt/busy4me/fb/fb-groups --category category
-```
-``` shell
-busy DB --update fb_groups --collect-info
-# collect info from first group from table fb_groups
-# execute /opt/busy4me/fb/fb-collect-info
-busy DB --update fb_groups --collect-info --loop
-# collect info from all groups in fb_groups
-# execute /opt/busy4me/fb/fb-collect-info --loop
-```
-``` shell
-busy DB --update fb_groups --save-my-groups
-# save user's groups in fb_groups table
-# execute /opt/busy4me/fb/fb-save-my-groups
-```
-``` shell
-busy DB --update fb_pages --save-my-pages
-# save user's pages in fb_pages table
-# execute /opt/busy4me/fb/fb-save-my-pages
-```
-``` shell
-busy DB --update fb_friends --save-my-friends
-# save user's friends in fb_friends table
-# execute /opt/busy4me/fb/fb-save-my-friends
-```
-
-#### SYSTEM
-- system commands
-``` shell
-busy SYSTEM --clip-clear
-# set clipboard blank
-# or
-busy SYSTEM -cc
-```
-> more functions under development
 ---  
 ## update
 - _"update"_ command run as _root_ 📌
@@ -301,9 +128,9 @@ update "frame01"
 # update file frame01
 ```
 
-## users in _busy4me_ system
+## users in _busybox_ system
 ``` shell
-busyman # runs all user's comands, shell scripts, DISPLAY scripts
+busybox # runs all user's commands, shell scripts, DISPLAY scripts
 ```
 
 ``` shell
